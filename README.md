@@ -54,7 +54,7 @@ Qualitätssicherung, Dokumentation und Präsentation.
 
 ## Projektfortschritt
 
-- [ ] AP 1 - Projektstart und Planung
+- [x] AP 1 - Projektstart und Planung
 - [ ] AP 2 - Ubuntu-Grundsystem
 - [ ] AP 3 - Netzwerk und SSH
 - [ ] AP 4 - Benutzer und Gruppen
