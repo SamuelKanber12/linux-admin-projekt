@@ -1,0 +1,41 @@
+# Testprotokoll - XYZ GmbH
+
+## 1. Ziel
+
+Nachweis der korrekten Funktion des Firmenservers
+durch nachvollziehbare technische Funktionstests.
+
+## 2. Bisherige Funktionstests
+
+| ID | AP | Test | Soll-Ergebnis | Ist-Ergebnis | Status |
+|---|---|---|---|---|---|
+| T01 | AP2 | Hostname | server01 | server01 | OK |
+| T02 | AP2 | Administratorrechte | root via sudo | root | OK |
+| T03 | AP2 | Grundpakete | Installiert | Installiert | OK |
+| T04 | AP2 | Cron-Dienst | Aktiv | Aktiv | OK |
+| T05 | AP3 | Gateway | Erreichbar | 0% Paketverlust | OK |
+| T06 | AP3 | DNS | Namensaufloesung | Erfolgreich | OK |
+| T07 | AP3 | SSH-Passwort | Anmeldung moeglich | Erfolgreich | OK |
+| T08 | AP3 | SSH-Schluessel | Anmeldung moeglich | Erfolgreich | OK |
+| T09 | AP3 | Firewall | Aktiv | Aktiv | OK |
+| T10 | AP3 | SSH nach UFW | Erreichbar | Erfolgreich | OK |
+| T11 | AP4 | Bash-Syntax | Fehlerfrei | Fehlerfrei | OK |
+| T12 | AP4 | Gruppenerstellung | 5 Gruppen | 5 Gruppen | OK |
+| T13 | AP4 | Benutzererstellung | 7 Benutzer | 7 Benutzer | OK |
+| T14 | AP4 | Gruppenmitgliedschaften | Korrekt | Korrekt | OK |
+| T15 | AP4 | Home-Verzeichnisse | 7 Verzeichnisse | 7 Verzeichnisse | OK |
+| T16 | AP4 | Idempotenz | Keine doppelten Neuanlagen | Erfolgreich | OK |
+| T17 | AP4 | Logging | Aktionen protokolliert | Erfolgreich | OK |
+| T18 | AP4 | Neustart mit nomodeset | Normaler Systemstart | Erfolgreich | OK |
+| T19 | AP4 | SSH nach Neustart | Anmeldung moeglich | Erfolgreich | OK |
+
+## 3. Nachweise
+
+- [Grundsystem](AP02_Grundsystem.md)
+- [Netzwerk und SSH](AP03_Netzwerk_SSH.md)
+- [Benutzer und Gruppen](AP04_Benutzer_Gruppen.md)
+- [Screenshots](../screenshots/)
+- [Benutzerverwaltungslog](../nachweise/logs/setup-users.log)
+
+Das Testprotokoll wird mit jedem weiteren
+Arbeitspaket erweitert.

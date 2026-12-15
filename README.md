@@ -57,7 +57,7 @@ Qualitätssicherung, Dokumentation und Präsentation.
 - [x] AP 1 - Projektstart und Planung
 - [x] AP 2 - Ubuntu-Grundsystem
 - [x] AP 3 - Netzwerk und SSH
-- [ ] AP 4 - Benutzer und Gruppen
+- [x] AP 4 - Benutzer und Gruppen
 - [ ] AP 5 - Firmenordner und Rechte
 - [ ] AP 6 - Benutzer- und Rechtefehler
 - [ ] AP 7 - Backup und Restore

@@ -1,0 +1,52 @@
+# Fehlerprotokoll - XYZ GmbH
+
+## F01 - Startprobleme der virtuellen Maschine
+
+- Arbeitspaket: AP 2 und AP 4
+- Fehler: Ubuntu bleibt beim Start haengen.
+- Analyse: Kernelprotokolle und Recovery-Modus.
+- Auffaelligkeit: Fehler der virtuellen Grafiktreiber.
+- Massnahme: Grafikcontroller gewechselt.
+- Ergebnis: Keine Verbesserung durch Wechsel allein.
+- Loesung: Kernelparameter nomodeset in GRUB.
+- Funktionstest: Neustart und SSH erfolgreich.
+- Status: Erfolgreich umgangen.
+- Genaue Fehlerursache nicht abschliessend bestaetigt.
+
+## F02 - SSH-Verbindung fehlgeschlagen
+
+- Arbeitspaket: AP 3
+- Fehler: Connection refused.
+- Ursache: Windows-SSH-Befehl auf dem Server ausgefuehrt.
+- Loesung: Befehl in Windows PowerShell ausgefuehrt.
+- Funktionstest: SSH-Anmeldung erfolgreich.
+- Status: Behoben.
+
+## F03 - Fehlerhafte GRUB-Konfiguration
+
+- Arbeitspaket: AP 4
+- Fehler: Bootparameter falsch eingetragen.
+- Ursache: Falsche Gross- und Kleinschreibung
+  sowie doppelte Variablendefinition.
+- Loesung: GRUB-Konfiguration korrigiert.
+- Massnahme: update-grub ausgefuehrt.
+- Funktionstest: Neustart erfolgreich.
+- Status: Behoben.
+
+## F04 - PAM-Modul fehlt
+
+- Arbeitspaket: AP 4
+- Fehler: pam_lastlog.so konnte nicht geladen werden.
+- Analyse: Meldung im vorherigen Startprotokoll.
+- Auswirkung: Anmeldung war weiterhin moeglich.
+- Ursache: Noch nicht abschliessend untersucht.
+- Status: Offen.
+
+## Nachweise
+
+- [Grafiktreiber](../screenshots/grafiktreiber.png)
+- [GRUB-Aktualisierung](../screenshots/grub.aktualisierung.png)
+- [Serverstart](../screenshots/serverstart.nomodeset.png)
+
+Das Fehlerprotokoll wird im weiteren Projektverlauf
+um weitere Fehlerfaelle ergaenzt.

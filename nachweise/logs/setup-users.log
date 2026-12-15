@@ -1,0 +1,28 @@
+2026-12-15 10:44:39 - Benutzerverwaltung gestartet
+2026-12-15 10:44:39 - Gruppe erstellt: it
+2026-12-15 10:44:39 - Gruppe erstellt: sales
+2026-12-15 10:44:39 - Gruppe erstellt: accounting
+2026-12-15 10:44:39 - Gruppe erstellt: management
+2026-12-15 10:44:39 - Gruppe erstellt: employees
+2026-12-15 10:44:39 - Benutzer erstellt: it.admin
+2026-12-15 10:44:39 - Benutzer erstellt: support01
+2026-12-15 10:44:39 - Benutzer erstellt: sales01
+2026-12-15 10:44:40 - Benutzer erstellt: sales02
+2026-12-15 10:44:40 - Benutzer erstellt: accounting01
+2026-12-15 10:44:40 - Benutzer erstellt: management01
+2026-12-15 10:44:40 - Benutzer erstellt: intern01
+2026-12-15 10:44:40 - Benutzerverwaltung erfolgreich abgeschlossen
+2026-12-15 10:47:42 - Benutzerverwaltung gestartet
+2026-12-15 10:47:42 - Gruppe existiert bereits: it
+2026-12-15 10:47:42 - Gruppe existiert bereits: sales
+2026-12-15 10:47:42 - Gruppe existiert bereits: accounting
+2026-12-15 10:47:42 - Gruppe existiert bereits: management
+2026-12-15 10:47:42 - Gruppe existiert bereits: employees
+2026-12-15 10:47:42 - Benutzer existiert bereits: it.admin
+2026-12-15 10:47:42 - Benutzer existiert bereits: support01
+2026-12-15 10:47:42 - Benutzer existiert bereits: sales01
+2026-12-15 10:47:42 - Benutzer existiert bereits: sales02
+2026-12-15 10:47:42 - Benutzer existiert bereits: accounting01
+2026-12-15 10:47:42 - Benutzer existiert bereits: management01
+2026-12-15 10:47:42 - Benutzer existiert bereits: intern01
+2026-12-15 10:47:42 - Benutzerverwaltung erfolgreich abgeschlossen
