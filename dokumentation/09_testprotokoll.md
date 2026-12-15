@@ -39,3 +39,19 @@ durch nachvollziehbare technische Funktionstests.
 
 Das Testprotokoll wird mit jedem weiteren
 Arbeitspaket erweitert.
+
+## 4. Funktionstests AP 5
+
+| ID | Test | Soll | Ist | Status |
+|---|---|---|---|---|
+| T20 | ACL-Installation | Installiert | Installiert | OK |
+| T21 | Skriptsyntax | Fehlerfrei | Fehlerfrei | OK |
+| T22 | Firmenordner | 5 Ordner | 5 Ordner | OK |
+| T23 | Ordnerrechte | 2770 | 2770 | OK |
+| T24 | Vertrieb eigener Ordner | Erlaubt | Erlaubt | OK |
+| T25 | Vertrieb Buchhaltung | Verweigert | Verweigert | OK |
+| T26 | IT Buchhaltung | Erlaubt | Erlaubt | OK |
+| T27 | Praktikant Public | Erlaubt | Erlaubt | OK |
+| T28 | Rechtevererbung | Korrekt | Noch zu bestaetigen | Offen |
+| T29 | Idempotenz | Unveraendert | Noch zu bestaetigen | Offen |
+

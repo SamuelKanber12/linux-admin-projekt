@@ -159,8 +159,8 @@ strukturierte Soll-Ist-Tests überprüft.
 
 Aktueller Stand:
 
-- 19 Einträge im zentralen Testprotokoll
-- 15 importierte Screenshot-Nachweise
+- 29 Testeinträge (27 bestanden, 2 offen)
+- 23 importierte Screenshot-Nachweise
 - Protokollierte Skriptausführungen
 - Erfolgreicher Wiederholungstest der Benutzerverwaltung
 
@@ -189,6 +189,7 @@ Bisherige Fehlerfälle:
 | AP 2 | [Ubuntu-Grundsystem](dokumentation/AP02_Grundsystem.md) |
 | AP 3 | [Netzwerk und SSH](dokumentation/AP03_Netzwerk_SSH.md) |
 | AP 4 | [Benutzer und Gruppen](dokumentation/AP04_Benutzer_Gruppen.md) |
+| AP 5 | [Firmenordner und Zugriffsrechte](dokumentation/AP05_Firmenordner_Rechte.md) |
 
 ## Screenshots
 
@@ -212,7 +213,7 @@ Bisherige Fehlerfälle:
 - [x] AP 2 – Ubuntu-Grundsystem
 - [x] AP 3 – Netzwerk und SSH
 - [x] AP 4 – Benutzer und Gruppen
-- [ ] AP 5 – Firmenordner und Rechte
+- [ ] AP 5 – Firmenordner und Rechte (umgesetzt, Abschlusskontrolle offen)
 - [ ] AP 6 – Benutzer- und Rechtefehler
 - [ ] AP 7 – Backup und Restore
 - [ ] AP 8 – Systemzustand und Logs

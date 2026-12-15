@@ -50,3 +50,18 @@
 
 Das Fehlerprotokoll wird im weiteren Projektverlauf
 um weitere Fehlerfaelle ergaenzt.
+
+## F01 - Erneuter Bootfehler am 15.12.2026
+
+- Systemstart bleibt beim Laden der Treiber haengen.
+- SSH-Verbindung endet mit Timeout.
+- nomodeset ist in GRUB weiterhin vorhanden.
+- Windows-Hypervisor und NEM-Modus sind aktiv.
+- Snail Execution Mode wurde festgestellt.
+- Kein alternativer Kernel vorhanden.
+- Recovery-Modus mit Resume erfolgreich.
+- SSH-Zugriff wiederhergestellt.
+
+Status: Offen.
+Recovery-Modus dient als temporaerer Workaround.
+Die eigentliche Ursache ist noch nicht nachgewiesen.
