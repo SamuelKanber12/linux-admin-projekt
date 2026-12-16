@@ -66,3 +66,19 @@ Arbeitspaket erweitert.
 | T33 | Gruppenmitgliedschaft sales03 | Korrekt | Korrekt | OK |
 | T34 | Vertriebszugriff sales03 | Erlaubt | Erlaubt | OK |
 | T35 | Logging Benutzererstellung | Vorhanden | Vorhanden | OK |
+
+## 6. Funktionstests AP 7
+
+| ID | Test | Soll | Ist | Status |
+|---|---|---|---|---|
+| T36 | Backup-Skript Syntax | Fehlerfrei | Fehlerfrei | OK |
+| T37 | Restore-Skript Syntax | Fehlerfrei | Fehlerfrei | OK |
+| T38 | Backup-Erstellung | Archiv vorhanden | Vorhanden | OK |
+| T39 | Backup-Berechtigungen | 600 | 600 | OK |
+| T40 | Backup-Logging | Vorhanden | Vorhanden | OK |
+| T41 | Restore nach Korrektur | Erfolgreich | Erfolgreich | OK |
+| T42 | SHA-256-Pruefsumme | Identisch | Identisch | OK |
+| T43 | Besitzer und Gruppe | sales01:sales | sales01:sales | OK |
+| T44 | Wiederhergestellte Rechte | 660 und IT-ACL | Korrekt | OK |
+| T45 | Alte Backups entfernen | Entfernt | Entfernt | OK |
+| T46 | Aktuelle Backups erhalten | Vorhanden | Vorhanden | OK |

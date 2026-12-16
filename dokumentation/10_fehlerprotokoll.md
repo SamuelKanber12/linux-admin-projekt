@@ -74,3 +74,27 @@ Die eigentliche Ursache ist noch nicht nachgewiesen.
 
 Die vollstaendige Analyse befindet sich in:
 [AP06 Fehleranalyse](AP06_Fehleranalyse.md)
+
+## F05 - Restore-Skript fehlgeschlagen
+
+- Datum: 16.12.2026
+- Arbeitspaket: AP 7
+- Fehler: Wiederherstellung abgebrochen.
+- Ursache: Inkompatible TAR-Optionen.
+- Konflikt: --keep-old-files und --no-overwrite-dir.
+- Analyse: Fehlermeldung und Restore-Log.
+- Loesung: --no-overwrite-dir entfernt.
+- Nachtest: Wiederherstellung erfolgreich.
+- SHA-256-Pruefsumme identisch.
+- Besitzer, Gruppe und Berechtigungen korrekt.
+- Status: Behoben.
+
+## AF07 - Geloeschte Datei wiederherstellen
+
+- Testdatei gesichert und anschliessend geloescht.
+- Wiederherstellung aus dem Backup durchgefuehrt.
+- Dateiinhalt und Berechtigungen geprueft.
+- Status: Erfolgreich abgeschlossen.
+
+Weitere Details:
+[AP07 Backup und Restore](AP07_Backup_Restore.md)

@@ -159,8 +159,8 @@ strukturierte Soll-Ist-Tests überprüft.
 
 Aktueller Stand:
 
-- 35 Testeinträge (33 bestanden, 2 offen)
-- 26 importierte Screenshot-Nachweise
+- 46 Testeinträge (44 bestanden, 2 offen)
+- 30 importierte Screenshot-Nachweise
 - Protokollierte Skriptausführungen
 - Erfolgreicher Wiederholungstest der Benutzerverwaltung
 
@@ -191,6 +191,7 @@ Bisherige Fehlerfälle:
 | AP 4 | [Benutzer und Gruppen](dokumentation/AP04_Benutzer_Gruppen.md) |
 | AP 5 | [Firmenordner und Zugriffsrechte](dokumentation/AP05_Firmenordner_Rechte.md) |
 | AP 6 | [Benutzer- und Rechtefehler](dokumentation/AP06_Fehleranalyse.md) |
+| AP 7 | [Backup und Restore](dokumentation/AP07_Backup_Restore.md) |
 
 ## Screenshots
 
@@ -216,14 +217,14 @@ Bisherige Fehlerfälle:
 - [x] AP 4 – Benutzer und Gruppen
 - [ ] AP 5 – Firmenordner und Rechte (umgesetzt, Abschlusskontrolle offen)
 - [x] AP 6 – Benutzer- und Rechtefehler
-- [ ] AP 7 – Backup und Restore
+- [x] AP 7 – Backup und Restore
 - [ ] AP 8 – Systemzustand und Logs
 - [ ] AP 9 – Automatisierung und Sicherheit
 - [ ] AP 10 – Betriebsstörungen
 - [ ] AP 11 – Qualitätssicherung
 - [ ] AP 12 – Abschlusspräsentation
 
-*Fortschritt: 6 von 12 technisch umgesetzt (AP 5 Abschlusskontrolle offen)*
+*Fortschritt: 7 von 12 technisch umgesetzt (AP 5 Abschlusskontrolle offen)*
 
 ## Lernziele
 
