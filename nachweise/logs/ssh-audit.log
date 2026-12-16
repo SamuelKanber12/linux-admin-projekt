@@ -1,0 +1,16 @@
+2026-12-16 14:48:48 - SSH-Audit gestartet.
+2026-12-16 14:48:48 - SSH-Dienst: active
+=== Erfolgreiche Anmeldungen ===
+Accepted publickey for admin from 10.0.2.2 port 61231 ssh2: ED25519 SHA256:5KorZXkniuAq4ELesHpd5kcEcKyeNn8vwPjNkgel0dM
+Accepted publickey for admin from 10.0.2.2 port 55760 ssh2: ED25519 SHA256:5KorZXkniuAq4ELesHpd5kcEcKyeNn8vwPjNkgel0dM
+Accepted publickey for admin from 10.0.2.2 port 49493 ssh2: ED25519 SHA256:5KorZXkniuAq4ELesHpd5kcEcKyeNn8vwPjNkgel0dM
+Accepted publickey for admin from 10.0.2.2 port 62746 ssh2: ED25519 SHA256:5KorZXkniuAq4ELesHpd5kcEcKyeNn8vwPjNkgel0dM
+Accepted publickey for admin from 10.0.2.2 port 52782 ssh2: ED25519 SHA256:5KorZXkniuAq4ELesHpd5kcEcKyeNn8vwPjNkgel0dM
+Accepted publickey for admin from 10.0.2.2 port 61882 ssh2: ED25519 SHA256:5KorZXkniuAq4ELesHpd5kcEcKyeNn8vwPjNkgel0dM
+Accepted publickey for admin from 10.0.2.2 port 62846 ssh2: ED25519 SHA256:5KorZXkniuAq4ELesHpd5kcEcKyeNn8vwPjNkgel0dM
+Erfolgreiche Anmeldungen: 7
+2026-12-16 14:48:48 - Protokollierte Fehlversuche: 0
+2026-12-16 14:48:48 - PermitRootLogin: without-password
+2026-12-16 14:48:48 - PasswordAuthentication: yes
+2026-12-16 14:48:48 - HINWEIS: Root-Login nicht vollstaendig deaktiviert.
+2026-12-16 14:48:48 - SSH-Audit abgeschlossen.

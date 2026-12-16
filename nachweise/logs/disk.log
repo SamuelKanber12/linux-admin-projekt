@@ -1,0 +1,7 @@
+2026-12-16 14:46:48 - Speicherpruefung gestartet.
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv   19G  6,9G   11G  40% /
+/dev/mapper/ubuntu--vg-ubuntu--lv   19G  6,9G   11G  40% /
+/dev/mapper/ubuntu--vg-ubuntu--lv   19G  6,9G   11G  40% /
+2026-12-16 14:46:48 - OK: / zu 40% belegt.
+2026-12-16 14:46:48 - Speicherpruefung abgeschlossen.

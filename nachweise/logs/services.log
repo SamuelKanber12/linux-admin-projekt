@@ -1,0 +1,15 @@
+2026-12-16 14:47:40 - Dienstepruefung gestartet.
+2026-12-16 14:47:40 - OK: ssh ist aktiv.
+2026-12-16 14:47:40 - OK: cron ist aktiv.
+2026-12-16 14:47:40 - OK: ufw ist aktiv.
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), disabled (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    Anywhere                  
+22/tcp (v6)                ALLOW IN    Anywhere (v6)             
+
+2026-12-16 14:47:41 - Dienstepruefung abgeschlossen.

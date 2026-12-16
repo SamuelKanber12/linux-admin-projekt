@@ -82,3 +82,17 @@ Arbeitspaket erweitert.
 | T44 | Wiederhergestellte Rechte | 660 und IT-ACL | Korrekt | OK |
 | T45 | Alte Backups entfernen | Entfernt | Entfernt | OK |
 | T46 | Aktuelle Backups erhalten | Vorhanden | Vorhanden | OK |
+
+## 7. Funktionstests AP 8
+
+| ID | Test | Soll | Ist | Status |
+|---|---|---|---|---|
+| T47 | Speicherstatus | Stimmt mit df ueberein | Korrekt | OK |
+| T48 | Dienstestatus | Stimmt mit systemctl ueberein | Korrekt | OK |
+| T49 | Erfolgreiche SSH-Logins | Anzeige | 7 erkannt | OK |
+| T50 | SSH-Fehlversuche | Zaehler vorhanden | 0 erkannt | OK |
+| T51 | SSH-Konfiguration | Ausgewertet | Ausgewertet | OK |
+| T52 | Logbericht | Datei erstellt | Erstellt | OK |
+| T53 | Speicherwarnung 79 Prozent | Keine Warnung | Keine Warnung | OK |
+| T54 | Speicherwarnung 80 Prozent | Warnung | Warnung | OK |
+| T55 | Speicherwarnung 81 Prozent | Warnung | Warnung | OK |

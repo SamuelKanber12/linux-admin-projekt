@@ -1,0 +1,80 @@
+======================================
+XYZ GmbH - System- und Logbericht
+======================================
+Server: server01
+Datum: Mi 16. Dez 14:49:34 UTC 2026
+Zeitraum: letzte 24 Stunden
+
+=== Systemzustand ===
+ 14:49:34 up 56 min,  2 users,  load average: 0,01, 0,01, 0,00
+
+=== Systemwarnungen und Fehler ===
+Dez 15 15:47:26 server01 kernel: workqueue: e1000_watchdog [e1000] hogged CPU for >13333us 32 times, consider switching to WQ_UNBOUND
+Dez 15 15:50:05 server01 kernel: clocksource: Long readout interval, skipping watchdog check: cs_nsec: 2112233097 wd_nsec: 2112232099
+Dez 15 16:03:27 server01 kernel: clocksource: Long readout interval, skipping watchdog check: cs_nsec: 15468428879 wd_nsec: 15468421566
+Dez 15 16:04:24 server01 (sd-exec-[2598]: /usr/lib/systemd/system-generators/friendly-recovery failed with exit status 1.
+Dez 15 16:04:32 server01 (sd-exec-[2934]: /usr/lib/systemd/system-generators/friendly-recovery failed with exit status 1.
+Dez 15 16:04:41 server01 (cron)[3618]: cron.service: Referenced but unset environment variable evaluates to an empty string: EXTRA_OPTS
+Dez 15 16:04:45 server01 (sd-exec-[3861]: /usr/lib/systemd/system-generators/friendly-recovery failed with exit status 1.
+Dez 15 16:04:46 server01 (sd-exec-[3906]: /usr/lib/systemd/system-generators/friendly-recovery failed with exit status 1.
+Dez 15 16:04:46 server01 (sd-exec-[3964]: /usr/lib/systemd/system-generators/friendly-recovery failed with exit status 1.
+Dez 15 16:04:47 server01 (sd-exec-[4031]: /usr/lib/systemd/system-generators/friendly-recovery failed with exit status 1.
+Dez 15 16:06:52 server01 kernel: hrtimer: interrupt took 3814337 ns
+Dez 15 16:07:08 server01 (sd-exec-[14467]: /usr/lib/systemd/system-generators/friendly-recovery failed with exit status 1.
+Dez 15 16:07:08 server01 dbus-daemon[624]: Unknown group "power" in message bus configuration file
+Dez 15 16:07:19 server01 (sd-exec-[14876]: /usr/lib/systemd/system-generators/friendly-recovery failed with exit status 1.
+-- Boot ede3cf0b90a549819a077e9f8d56581a --
+Dez 16 13:48:55 server01 kernel: Booted with the nomodeset parameter. Only the system framebuffer will be available
+Dez 16 13:48:55 server01 kernel: APIC calibration not consistent with PM-Timer: 96ms instead of 100ms
+Dez 16 13:48:55 server01 kernel: acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge
+Dez 16 13:48:55 server01 kernel: Driver imsttfb not loading because of nomodeset parameter
+Dez 16 13:48:55 server01 kernel: Driver asiliantfb not loading because of nomodeset parameter
+Dez 16 13:48:55 server01 kernel: device-mapper: core: CONFIG_IMA_DISABLE_HTABLE is disabled. Duplicate IMA measurements will not be recorded in the IMA log.
+Dez 16 13:48:56 server01 systemd-journald[321]: File /var/log/journal/f15151d94ca6446eb9572cadaddaef9f/system.journal corrupted or uncleanly shut down, renaming and replacing.
+Dez 16 13:48:58 server01 lvm[475]: PV /dev/sda3 online, VG ubuntu-vg is complete.
+Dez 16 13:48:58 server01 lvm[475]: VG ubuntu-vg finished
+Dez 16 13:49:04 server01 (sd-exec-[873]: /usr/lib/systemd/system-generators/friendly-recovery failed with exit status 1.
+Dez 16 13:49:05 server01 (cron)[900]: cron.service: Referenced but unset environment variable evaluates to an empty string: EXTRA_OPTS
+Dez 16 13:49:05 server01 kernel: kauditd_printk_skb: 106 callbacks suppressed
+Dez 16 13:49:10 server01 login[968]: PAM unable to dlopen(pam_lastlog.so): /usr/lib/security/pam_lastlog.so: cannot open shared object file: No such file or directory
+Dez 16 13:49:10 server01 login[968]: PAM adding faulty module: pam_lastlog.so
+Dez 16 13:49:15 server01 systemd-journald[321]: File /var/log/journal/f15151d94ca6446eb9572cadaddaef9f/user-1001.journal corrupted or uncleanly shut down, renaming and replacing.
+Dez 16 14:38:01 server01 kernel: clocksource: Long readout interval, skipping watchdog check: cs_nsec: 2413863611 wd_nsec: 2413862510
+
+=== SSH-Meldungen ===
+Started ssh.service - OpenBSD Secure Shell server.
+Accepted publickey for admin from 10.0.2.2 port 49493 ssh2: ED25519 SHA256:5KorZXkniuAq4ELesHpd5kcEcKyeNn8vwPjNkgel0dM
+pam_unix(sshd:session): session opened for user admin(uid=1001) by admin(uid=0)
+Accepted publickey for admin from 10.0.2.2 port 62746 ssh2: ED25519 SHA256:5KorZXkniuAq4ELesHpd5kcEcKyeNn8vwPjNkgel0dM
+pam_unix(sshd:session): session opened for user admin(uid=1001) by admin(uid=0)
+pam_unix(sshd:session): session closed for user admin
+Accepted publickey for admin from 10.0.2.2 port 52782 ssh2: ED25519 SHA256:5KorZXkniuAq4ELesHpd5kcEcKyeNn8vwPjNkgel0dM
+pam_unix(sshd:session): session opened for user admin(uid=1001) by admin(uid=0)
+pam_unix(sshd:session): session closed for user admin
+Accepted publickey for admin from 10.0.2.2 port 61882 ssh2: ED25519 SHA256:5KorZXkniuAq4ELesHpd5kcEcKyeNn8vwPjNkgel0dM
+pam_unix(sshd:session): session opened for user admin(uid=1001) by admin(uid=0)
+pam_unix(sshd:session): session closed for user admin
+Accepted publickey for admin from 10.0.2.2 port 62846 ssh2: ED25519 SHA256:5KorZXkniuAq4ELesHpd5kcEcKyeNn8vwPjNkgel0dM
+pam_unix(sshd:session): session opened for user admin(uid=1001) by admin(uid=0)
+pam_unix(sshd:session): session closed for user admin
+
+=== SSH-Anmeldestatistik ===
+Erfolgreiche Anmeldungen: 7
+Fehlgeschlagene Anmeldungen: 0
+
+=== Angemeldete Benutzer ===
+admin    tty1         2026-12-16 13:49
+admin    pts/0        2026-12-16 13:53 (10.0.2.2)
+admin    pts/1        2026-12-16 14:49 (10.0.2.2)
+
+=== Wichtige Dienste ===
+ssh: active
+cron: active
+ufw: active
+
+=== Fehlgeschlagene Dienste ===
+  UNIT LOAD ACTIVE SUB DESCRIPTION
+
+0 loaded units listed.
+
+=== Ende des Berichts ===
