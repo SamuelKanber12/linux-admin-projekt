@@ -55,3 +55,14 @@ Arbeitspaket erweitert.
 | T28 | Rechtevererbung | Korrekt | Noch zu bestaetigen | Offen |
 | T29 | Idempotenz | Unveraendert | Noch zu bestaetigen | Offen |
 
+
+## 5. Funktionstests AP 6
+
+| ID | Test | Soll | Ist | Status |
+|---|---|---|---|---|
+| T30 | Schreibrecht wiederherstellen | Erlaubt | Erlaubt | OK |
+| T31 | Unzulaessigen Zugriff sperren | Verweigert | Verweigert | OK |
+| T32 | Neuen Mitarbeiter erstellen | Erstellt | Erstellt | OK |
+| T33 | Gruppenmitgliedschaft sales03 | Korrekt | Korrekt | OK |
+| T34 | Vertriebszugriff sales03 | Erlaubt | Erlaubt | OK |
+| T35 | Logging Benutzererstellung | Vorhanden | Vorhanden | OK |

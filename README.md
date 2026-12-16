@@ -137,7 +137,7 @@ Die Benutzerverwaltung erfolgt automatisiert
 | management | Geschäftsführung |
 | employees | Mitarbeiter |
 
-Aktuell wurden fünf Gruppen und sieben
+Aktuell wurden fünf Gruppen und acht
 Benutzer erfolgreich eingerichtet.
 
 ## Sicherheitskonzept
@@ -159,8 +159,8 @@ strukturierte Soll-Ist-Tests überprüft.
 
 Aktueller Stand:
 
-- 29 Testeinträge (27 bestanden, 2 offen)
-- 23 importierte Screenshot-Nachweise
+- 35 Testeinträge (33 bestanden, 2 offen)
+- 26 importierte Screenshot-Nachweise
 - Protokollierte Skriptausführungen
 - Erfolgreicher Wiederholungstest der Benutzerverwaltung
 
@@ -190,6 +190,7 @@ Bisherige Fehlerfälle:
 | AP 3 | [Netzwerk und SSH](dokumentation/AP03_Netzwerk_SSH.md) |
 | AP 4 | [Benutzer und Gruppen](dokumentation/AP04_Benutzer_Gruppen.md) |
 | AP 5 | [Firmenordner und Zugriffsrechte](dokumentation/AP05_Firmenordner_Rechte.md) |
+| AP 6 | [Benutzer- und Rechtefehler](dokumentation/AP06_Fehleranalyse.md) |
 
 ## Screenshots
 
@@ -214,7 +215,7 @@ Bisherige Fehlerfälle:
 - [x] AP 3 – Netzwerk und SSH
 - [x] AP 4 – Benutzer und Gruppen
 - [ ] AP 5 – Firmenordner und Rechte (umgesetzt, Abschlusskontrolle offen)
-- [ ] AP 6 – Benutzer- und Rechtefehler
+- [x] AP 6 – Benutzer- und Rechtefehler
 - [ ] AP 7 – Backup und Restore
 - [ ] AP 8 – Systemzustand und Logs
 - [ ] AP 9 – Automatisierung und Sicherheit
@@ -222,7 +223,7 @@ Bisherige Fehlerfälle:
 - [ ] AP 11 – Qualitätssicherung
 - [ ] AP 12 – Abschlusspräsentation
 
-*Fortschritt: 4 von 12 Arbeitspaketen*
+*Fortschritt: 6 von 12 technisch umgesetzt (AP 5 Abschlusskontrolle offen)*
 
 ## Lernziele
 

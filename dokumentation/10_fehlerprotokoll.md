@@ -65,3 +65,12 @@ um weitere Fehlerfaelle ergaenzt.
 Status: Offen.
 Recovery-Modus dient als temporaerer Workaround.
 Die eigentliche Ursache ist noch nicht nachgewiesen.
+
+## AP 6 - Bearbeitete Admin-Faelle
+
+- AF01: Fehlende Schreibberechtigung - behoben.
+- AF02: Unzulaessiger Buchhaltungszugriff - behoben.
+- AF03: Neuer Mitarbeiter - erfolgreich integriert.
+
+Die vollstaendige Analyse befindet sich in:
+[AP06 Fehleranalyse](AP06_Fehleranalyse.md)
