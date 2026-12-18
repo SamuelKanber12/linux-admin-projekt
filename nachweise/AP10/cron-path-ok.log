@@ -1,0 +1,10 @@
+/root
+=== Speicherpruefung ===
+Server: server01
+2026-12-18 12:05:01 - Speicherpruefung gestartet.
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv   19G  7,0G   11G  40% /
+/dev/mapper/ubuntu--vg-ubuntu--lv   19G  7,0G   11G  40% /
+/dev/mapper/ubuntu--vg-ubuntu--lv   19G  7,0G   11G  40% /
+2026-12-18 12:05:01 - OK: / zu 40% belegt.
+2026-12-18 12:05:01 - Speicherpruefung abgeschlossen.

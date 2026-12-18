@@ -135,3 +135,5 @@ Administratorkonten zugewiesen.
 Eine weitere SSH-Härtung erfolgt nach den Fehlertests.
 
 [Nachweis: Sicherheitsstatus](../screenshots/AP09_07_Sicherheitsstatus.png)
+
+*Aktualisierung:* Die angekündigte SSH-Härtung wurde in [AP10](AP10_Betriebsstoerungen.md) umgesetzt und erfolgreich getestet.

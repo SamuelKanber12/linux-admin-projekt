@@ -1,0 +1,9 @@
+2026-12-18 12:16:07 - Speicherpruefung gestartet.
+Filesystem Size Used Avail Use% Mounted on
+/dev/AP10_NORMAL 100G 79G 21G 79% /simulation-normal
+/dev/AP10_GRENZE 100G 80G 20G 80% /simulation-grenze
+/dev/AP10_VOLL 100G 100G 0G 100% /simulation-voll
+2026-12-18 12:16:07 - WARNUNG: /simulation-grenze zu 80% belegt!
+2026-12-18 12:16:07 - OK: /simulation-normal zu 79% belegt.
+2026-12-18 12:16:07 - WARNUNG: /simulation-voll zu 100% belegt!
+2026-12-18 12:16:07 - Speicherpruefung abgeschlossen.
