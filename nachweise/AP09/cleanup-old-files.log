@@ -1,0 +1,34 @@
+2026-12-18 09:27:39 | Bereinigung gestartet - Modus: --dry-run
+2026-12-18 09:27:39 | Dateimuster: company-20??-??-??_*.tar.gz
+2026-12-18 09:27:39 | Dateien vorher: 3
+/backup/company/company-2000-01-01_AP09-TEST.tar.gz
+2026-12-18 09:27:39 | Dateien nachher: 3
+2026-12-18 09:27:39 | Gelöschte Dateien: 0
+2026-12-18 09:27:39 | Dateimuster: log-report-20??-??-??_*.txt
+2026-12-18 09:27:39 | Dateien vorher: 2
+/var/log/company-admin/log-report-2000-01-01_AP09-TEST.txt
+2026-12-18 09:27:39 | Dateien nachher: 2
+2026-12-18 09:27:39 | Gelöschte Dateien: 0
+2026-12-18 09:27:40 | Dateimuster: daily-report-20??-??-??.txt
+2026-12-18 09:27:40 | Dateien vorher: 1
+/var/log/company-admin/daily-report-2000-01-01.txt
+2026-12-18 09:27:40 | Dateien nachher: 1
+2026-12-18 09:27:40 | Gelöschte Dateien: 0
+2026-12-18 09:27:40 | Bereinigung erfolgreich abgeschlossen.
+2026-12-18 09:29:09 | Bereinigung gestartet - Modus: cleanup
+2026-12-18 09:29:09 | Dateimuster: company-20??-??-??_*.tar.gz
+2026-12-18 09:29:09 | Dateien vorher: 3
+/backup/company/company-2000-01-01_AP09-TEST.tar.gz
+2026-12-18 09:29:09 | Dateien nachher: 2
+2026-12-18 09:29:09 | Gelöschte Dateien: 1
+2026-12-18 09:29:09 | Dateimuster: log-report-20??-??-??_*.txt
+2026-12-18 09:29:09 | Dateien vorher: 2
+/var/log/company-admin/log-report-2000-01-01_AP09-TEST.txt
+2026-12-18 09:29:09 | Dateien nachher: 1
+2026-12-18 09:29:09 | Gelöschte Dateien: 1
+2026-12-18 09:29:09 | Dateimuster: daily-report-20??-??-??.txt
+2026-12-18 09:29:09 | Dateien vorher: 1
+/var/log/company-admin/daily-report-2000-01-01.txt
+2026-12-18 09:29:09 | Dateien nachher: 0
+2026-12-18 09:29:09 | Gelöschte Dateien: 1
+2026-12-18 09:29:09 | Bereinigung erfolgreich abgeschlossen.

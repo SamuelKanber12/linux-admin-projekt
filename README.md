@@ -159,8 +159,8 @@ strukturierte Soll-Ist-Tests überprüft.
 
 Aktueller Stand:
 
-- 55 Testeinträge (53 bestanden, 2 offen)
-- 35 importierte Screenshot-Nachweise
+- 55 Testeinträge bis AP8 (53 bestanden, 2 offen), AP9-Tests separat dokumentiert
+- 42 importierte Screenshot-Nachweise
 - Protokollierte Skriptausführungen
 - Erfolgreicher Wiederholungstest der Benutzerverwaltung
 
@@ -193,6 +193,7 @@ Bisherige Fehlerfälle:
 | AP 6 | [Benutzer- und Rechtefehler](dokumentation/AP06_Fehleranalyse.md) |
 | AP 7 | [Backup und Restore](dokumentation/AP07_Backup_Restore.md) |
 | AP 8 | [Systemzustand und Logs](dokumentation/AP08_Systemzustand_Logs.md) |
+| AP 9 | [Automatisierung und Sicherheit](dokumentation/AP09_Automatisierung.md) |
 
 ## Screenshots
 
@@ -220,12 +221,12 @@ Bisherige Fehlerfälle:
 - [x] AP 6 – Benutzer- und Rechtefehler
 - [x] AP 7 – Backup und Restore
 - [x] AP 8 – Systemzustand und Logs
-- [ ] AP 9 – Automatisierung und Sicherheit
+- [x] AP 9 – Automatisierung und Sicherheit
 - [ ] AP 10 – Betriebsstörungen
 - [ ] AP 11 – Qualitätssicherung
 - [ ] AP 12 – Abschlusspräsentation
 
-*Fortschritt: 8 von 12 technisch umgesetzt (AP 5 Abschlusskontrolle offen)*
+*Fortschritt: 9 von 12 technisch umgesetzt (AP 5 Abschlusskontrolle offen)*
 
 ## Lernziele
 

@@ -1,0 +1,19 @@
+
+# AP9.3 – Automatische Serveradministration
+SHELL=/bin/bash
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+
+# Tägliches Backup um 17:00 Uhr
+0 17 * * * /opt/company/scripts/backup-company.sh
+
+# Täglicher Administrator-Tagesbericht um 16:30 Uhr
+30 16 * * * /opt/company/scripts/daily-admin-report.sh
+
+# Speicherprüfung zu jeder vollen Stunde
+0 * * * * /opt/company/scripts/check-disk.sh
+
+# Log-Bericht freitags um 18:00 Uhr
+0 18 * * 5 /opt/company/scripts/log-report.sh
+
+# Dateibereinigung freitags um 19:00 Uhr
+0 19 * * 5 /opt/company/scripts/cleanup-old-files.sh

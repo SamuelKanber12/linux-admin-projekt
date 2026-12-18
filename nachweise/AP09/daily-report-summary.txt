@@ -1,0 +1,25 @@
+========================================
+========================================
+Datum: 18.12.2026 11:15:06
+Server: server01
+===== SPEICHERAUSLASTUNG =====
+Server: server01
+Prüfskript erfolgreich ausgeführt.
+===== DIENSTE UND FIREWALL =====
+Prüfskript erfolgreich ausgeführt.
+===== SSH-SICHERHEIT =====
+Prüfskript erfolgreich ausgeführt.
+===== LOGAUSWERTUNG =====
+======================================
+======================================
+Server: server01
+Datum: Fr 18. Dez 11:15:07 CET 2026
+Fehlgeschlagene Anmeldungen: 0
+Prüfskript erfolgreich ausgeführt.
+===== BACKUP-STATUS =====
+Vorhandene Backups: 3
+Neuestes Backup: /backup/company/company-2026-12-18_10-40-01_141707009.tar.gz
+OK: Backup ist aktuell.
+===== ZUSAMMENFASSUNG =====
+Fehlgeschlagene Prüfskripte/Verzeichnisprüfungen: 0
+Bericht erstellt: 2026-12-18 11:15:07
