@@ -52,8 +52,8 @@ Arbeitspaket erweitert.
 | T25 | Vertrieb Buchhaltung | Verweigert | Verweigert | OK |
 | T26 | IT Buchhaltung | Erlaubt | Erlaubt | OK |
 | T27 | Praktikant Public | Erlaubt | Erlaubt | OK |
-| T28 | Rechtevererbung | Korrekt | Noch zu bestaetigen | Offen |
-| T29 | Idempotenz | Unveraendert | Noch zu bestaetigen | Offen |
+| T28 | Rechtevererbung | Korrekt | ACL-Vererbung bestaetigt | OK |
+| T29 | Idempotenz | Unveraendert | Zwei Skriptlaeufe ohne Rechteaenderung | OK |
 
 
 ## 5. Funktionstests AP 6
@@ -96,3 +96,51 @@ Arbeitspaket erweitert.
 | T53 | Speicherwarnung 79 Prozent | Keine Warnung | Keine Warnung | OK |
 | T54 | Speicherwarnung 80 Prozent | Warnung | Warnung | OK |
 | T55 | Speicherwarnung 81 Prozent | Warnung | Warnung | OK |
+
+## 8. Funktionstests AP9
+
+| ID | Test | Soll | Ist | Status |
+|---|---|---|---|---|
+| T56 | Bereinigung im Testmodus | Keine Loeschung | Keine Loeschung | OK |
+| T57 | Automatische Dateibereinigung | Alte Testdateien entfernt | Erfolgreich | OK |
+| T58 | Veraltetes Backup | Warnung | Warnung erkannt | OK |
+| T59 | Automatisches Cron-Backup | Archiv erstellt | Archiv erstellt | OK |
+| T60 | Aktuelles Backup | Positiver Bericht | OK gemeldet | OK |
+
+[Nachweise AP9](AP09_Automatisierung.md)
+
+## 9. Funktionstests AP10
+
+| ID | Test | Soll | Ist | Status |
+|---|---|---|---|---|
+| T61 | SSH-Dienst stoppen | Inaktiv | Inaktiv | OK |
+| T62 | SSH-Verbindung bei Ausfall | Verbindung scheitert | Abgelehnt | OK |
+| T63 | Dienstueberwachung | Ausfall erkannt | Warnung | OK |
+| T64 | SSH wiederherstellen | Dienst erreichbar | Erfolgreich | OK |
+| T65 | Relativer Cron-Pfad | Fehler erkannt | Datei nicht gefunden | OK |
+| T66 | Absoluter Cron-Pfad | Skript erfolgreich | Erfolgreich | OK |
+| T67 | Fehlgeschlagener SSH-Login | Protokolliert | Protokolliert | OK |
+| T68 | SSH-Sicherheitsaudit | Fehlversuch erkannt | Erkannt | OK |
+| T69 | SSH-Schluesselanmeldung | Anmeldung moeglich | Erfolgreich | OK |
+| T70 | SSH-Passwortanmeldung | Abgelehnt | Abgelehnt | OK |
+| T71 | Backup-Berechtigungen | Fremdzugriff verweigert | Verweigert | OK |
+| T72 | Simulierter voller Speicher | Warnung | Warnung bei 100 Prozent | OK |
+
+[Nachweise AP10](AP10_Betriebsstoerungen.md)
+
+## 10. Abschlusspruefungen AP11
+
+| ID | Test | Soll | Ist | Status |
+|---|---|---|---|---|
+| T73 | Bash-Syntaxpruefung | Keine Syntaxfehler | 10 von 10 Skripten OK | OK |
+| T74 | Systemdienste und Firewall | Aktiv | Aktiv | OK |
+| T75 | Manuelles Abschlussbackup | Archiv erstellt | Erfolgreich | OK |
+| T76 | Aktualisierter Tagesbericht | Backup aktuell | OK gemeldet | OK |
+| T77 | SHA256-Skriptvergleich | Identische Inhalte | 10 von 10 identisch | OK |
+| T78 | Cron-Logbericht | Bericht erstellt | Erfolgreich | OK |
+| T79 | Cron-Bereinigung im Testmodus | Keine Loeschung | 0 Dateien geloescht | OK |
+| T80 | Cron-Tagesbericht | Bericht erstellt | Erfolgreich | OK |
+| T81 | Regulaeres Cron-Backup | Archiv erstellt | 17 Uhr erfolgreich | OK |
+| T82 | Regulaere Cron-Speicherpruefung | Aufruf protokolliert | 17 Uhr protokolliert | OK |
+| T83 | PAM-Konsolenanmeldung | Erfolgreich | Erfolgreich | OK |
+| T84 | PAM-Fehlermeldung | Keine erneute Meldung | Keine Meldung | OK |

@@ -159,8 +159,8 @@ strukturierte Soll-Ist-Tests überprüft.
 
 Aktueller Stand:
 
-- 55 Testeinträge bis AP8 (53 bestanden, 2 offen), AP9-Tests separat dokumentiert
-- 52 importierte Screenshot-Nachweise
+- 84 Testeinträge (84 bestanden, 0 offen)
+- 60 importierte Screenshot-Nachweise
 - Protokollierte Skriptausführungen
 - Erfolgreicher Wiederholungstest der Benutzerverwaltung
 
@@ -177,7 +177,7 @@ Bisherige Fehlerfälle:
 - Startprobleme der virtuellen Maschine
 - Fehlgeschlagene SSH-Verbindung
 - Fehlerhafte GRUB-Konfiguration
-- Fehlendes PAM-Modul (Untersuchung offen)
+- Veralteter PAM-Eintrag korrigiert (Nachtest erfolgreich)
 
 [Zum Fehlerprotokoll](dokumentation/10_fehlerprotokoll.md)
 
@@ -195,6 +195,7 @@ Bisherige Fehlerfälle:
 | AP 8 | [Systemzustand und Logs](dokumentation/AP08_Systemzustand_Logs.md) |
 | AP 9 | [Automatisierung und Sicherheit](dokumentation/AP09_Automatisierung.md) |
 | AP 10 | [Betriebsstörungen und Fehleranalyse](dokumentation/AP10_Betriebsstoerungen.md) |
+| AP 11 | [Qualitätssicherung](dokumentation/AP11_Qualitaetssicherung.md) |
 
 ## Screenshots
 
@@ -218,16 +219,16 @@ Bisherige Fehlerfälle:
 - [x] AP 2 – Ubuntu-Grundsystem
 - [x] AP 3 – Netzwerk und SSH
 - [x] AP 4 – Benutzer und Gruppen
-- [ ] AP 5 – Firmenordner und Rechte (umgesetzt, Abschlusskontrolle offen)
+- [x] AP 5 – Firmenordner und Rechte
 - [x] AP 6 – Benutzer- und Rechtefehler
 - [x] AP 7 – Backup und Restore
 - [x] AP 8 – Systemzustand und Logs
 - [x] AP 9 – Automatisierung und Sicherheit
 - [x] AP 10 – Betriebsstörungen
-- [ ] AP 11 – Qualitätssicherung
+- [x] AP 11 – Qualitätssicherung
 - [ ] AP 12 – Abschlusspräsentation
 
-*Fortschritt: 10 von 12 technisch umgesetzt (AP 5 Abschlusskontrolle offen)*
+*Fortschritt: 11 von 12 abgeschlossen (AP 12 steht noch aus)*
 
 ## Lernziele
 

@@ -1,0 +1,5 @@
+SHELL=/bin/bash
+PATH=/usr/sbin:/usr/bin:/sbin:/bin
+59 16 19 12 * root /opt/company/scripts/log-report.sh > /var/log/company-admin/ap11-cron-test/log-report.log 2>&1
+59 16 19 12 * root /opt/company/scripts/cleanup-old-files.sh --dry-run > /var/log/company-admin/ap11-cron-test/cleanup.log 2>&1
+00 17 19 12 * root /opt/company/scripts/daily-admin-report.sh > /var/log/company-admin/ap11-cron-test/daily-report.log 2>&1

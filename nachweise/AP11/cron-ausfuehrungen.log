@@ -1,0 +1,5 @@
+Dez 19 16:59:01 server01 CRON[1505]: (root) CMD (/opt/company/scripts/log-report.sh > /var/log/company-admin/ap11-cron-test/log-report.log 2>&1)
+Dez 19 16:59:01 server01 CRON[1506]: (root) CMD (/opt/company/scripts/cleanup-old-files.sh --dry-run > /var/log/company-admin/ap11-cron-test/cleanup.log 2>&1)
+Dez 19 17:00:01 server01 CRON[1611]: (root) CMD (/opt/company/scripts/daily-admin-report.sh > /var/log/company-admin/ap11-cron-test/daily-report.log 2>&1)
+Dez 19 17:00:01 server01 CRON[1612]: (root) CMD (/opt/company/scripts/backup-company.sh)
+Dez 19 17:00:01 server01 CRON[1614]: (root) CMD (/opt/company/scripts/check-disk.sh)

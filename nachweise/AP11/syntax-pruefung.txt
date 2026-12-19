@@ -1,0 +1,10 @@
+OK: skripte/backup-company.sh
+OK: skripte/check-disk.sh
+OK: skripte/check-services.sh
+OK: skripte/cleanup-old-files.sh
+OK: skripte/daily-admin-report.sh
+OK: skripte/log-report.sh
+OK: skripte/restore-company.sh
+OK: skripte/setup-folders.sh
+OK: skripte/setup-users.sh
+OK: skripte/ssh-audit.sh

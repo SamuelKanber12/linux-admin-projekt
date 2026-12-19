@@ -98,3 +98,81 @@ Die vollstaendige Analyse befindet sich in:
 
 Weitere Details:
 [AP07 Backup und Restore](AP07_Backup_Restore.md)
+
+## F06 – Veraltetes Backup (AP9/AP10)
+
+- Fehler: Tagesbericht meldet ein veraltetes Backup.
+- Analyse: Zeitstempel und Backup-Protokoll kontrolliert.
+- Ursache des zuvor verpassten Backups nicht eindeutig belegt.
+- Lösung: Sicherung aktualisiert und Cron-Ausführung getestet.
+- Nachtest: Backup-Status aktuell.
+- Status: Sicherungszustand wiederhergestellt.
+
+## F07 – SSH-Dienstausfall (AP10)
+
+- Kontrolliert simulierter Ausfall.
+- Ursache: SSH-Dienst und Socket gestoppt.
+- Analyse: systemctl, Verbindungstest und Diensteüberwachung.
+- Lösung: Dienst und Socket wieder gestartet.
+- Nachtest: SSH-Verbindung erfolgreich.
+- Status: Behoben.
+
+## F08 – Fehlerhafter Cron-Pfad (AP10)
+
+- Fehler: Skript wurde nicht gefunden.
+- Ursache: Relativer Pfad bei abweichendem Arbeitsverzeichnis.
+- Analyse: Cron-Testprotokoll ausgewertet.
+- Lösung: Absoluten Skriptpfad verwendet.
+- Nachtest: Speicherprüfung erfolgreich.
+- Status: Behoben.
+
+## F09 – Fehlgeschlagene SSH-Anmeldung (AP10)
+
+- Kontrollierter Anmeldeversuch mit ungültigem Benutzer.
+- Analyse: Journal und SSH-Audit.
+- Maßnahme: Root- und Passwortanmeldung deaktiviert.
+- Nachtest: Schlüsselanmeldung erfolgreich, Passwortanmeldung abgelehnt.
+- Status: Sicherheitsprüfung erfolgreich.
+
+## F10 – Unsichere Backup-Rechte (AP10)
+
+- Fehler mit harmloser Testdatei simuliert.
+- Ursache: Zu großzügige Zugriffsrechte.
+- Lösung: Verzeichnis 700, Datei 600.
+- Nachtest: Unberechtigter Zugriff verweigert.
+- Status: Test erfolgreich; produktive Backups geschützt.
+
+## F11 – Hohe Speicherbelegung (AP10)
+
+- Kontrollierte Simulation mit 79, 80 und 100 Prozent.
+- Analyse: Warnschwelle des Speicherskripts geprüft.
+- Ergebnis: Warnungen ab 80 Prozent korrekt.
+- Tatsächlicher Speicher wurde nicht künstlich gefüllt.
+- Status: Überwachung erfolgreich getestet.
+
+## F12 – Verpasste Cron-Ausführung (AP11)
+
+- Datum: 19.12.2026.
+- Fehler: Tagesbericht um 16:30 Uhr nicht erstellt.
+- Analyse: Serverstart erst um 16:41 Uhr.
+- Lösung: Backup und Tagesbericht manuell nachgeholt.
+- Nachtest: Cron-Aufrufe und reguläres Backup erfolgreich.
+- Einschränkung: Normale Cronjobs benötigen einen laufenden Server.
+
+## Weiterführende Nachweise
+
+- [AP9 Automatisierung](AP09_Automatisierung.md)
+- [AP10 Betriebsstörungen](AP10_Betriebsstoerungen.md)
+- [AP11 Qualitätssicherung](AP11_Qualitaetssicherung.md)
+
+## F04 – Erfolgreicher Nachtest am 19.12.2026
+
+- Ursache: Veralteter optionaler PAM-Eintrag in /etc/pam.d/login.
+- Originalkonfiguration vor der Änderung gesichert.
+- Ausschließlich den Eintrag pam_lastlog.so auskommentiert.
+- Neue lokale Anmeldung um 17:13 Uhr erfolgreich.
+- Ungültige Anmeldungen werden weiterhin abgelehnt.
+- Keine erneute Fehlermeldung zum fehlenden Modul.
+- Status: Behoben.
+
+Quelle: https://bugs.launchpad.net/bugs/2060676

@@ -94,3 +94,10 @@ Zugriff auf die jeweiligen Firmenordner.
 - [AP05_06_Zugriffstests.png](../screenshots/AP05_06_Zugriffstests.png)
 - [AP05_07_Rechtevererbung.png](../screenshots/AP05_07_Rechtevererbung.png)
 - [AP05_08_Idempotenztest.png](../screenshots/AP05_08_Idempotenztest.png)
+
+## Abschlusskontrolle am 19.12.2026
+
+Die Testfälle T28 und T29 wurden erfolgreich abgeschlossen.
+ACL-Vererbung und Idempotenz des Ordnerskripts sind nachgewiesen.
+
+[Abschlussprüfung AP11](AP11_Qualitaetssicherung.md)

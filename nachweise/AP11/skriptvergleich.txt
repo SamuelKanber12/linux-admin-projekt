@@ -1,0 +1,10 @@
+backup-company.sh: OK
+check-disk.sh: OK
+check-services.sh: OK
+cleanup-old-files.sh: OK
+daily-admin-report.sh: OK
+log-report.sh: OK
+restore-company.sh: OK
+setup-folders.sh: OK
+setup-users.sh: OK
+ssh-audit.sh: OK

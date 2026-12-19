@@ -1,0 +1,14 @@
+2026-12-19 16:59:01 | Bereinigung gestartet - Modus: --dry-run
+2026-12-19 16:59:01 | Dateimuster: company-20??-??-??_*.tar.gz
+2026-12-19 16:59:01 | Dateien vorher: 4
+2026-12-19 16:59:01 | Dateien nachher: 4
+2026-12-19 16:59:01 | Gelöschte Dateien: 0
+2026-12-19 16:59:01 | Dateimuster: log-report-20??-??-??_*.txt
+2026-12-19 16:59:01 | Dateien vorher: 6
+2026-12-19 16:59:01 | Dateien nachher: 6
+2026-12-19 16:59:01 | Gelöschte Dateien: 0
+2026-12-19 16:59:01 | Dateimuster: daily-report-20??-??-??.txt
+2026-12-19 16:59:01 | Dateien vorher: 2
+2026-12-19 16:59:01 | Dateien nachher: 2
+2026-12-19 16:59:01 | Gelöschte Dateien: 0
+2026-12-19 16:59:01 | Bereinigung erfolgreich abgeschlossen.
